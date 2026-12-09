@@ -1,4 +1,12 @@
-# Spring Petclinic · APF2 y APF3 · Pruebas de Software (UTP)
+# Spring Petclinic · Proyecto final · Pruebas de Software (UTP)
+
+## Entrega final (semana 18)
+
+- Informe final: [informe/Informe_Final_Proyecto.pdf](informe/Informe_Final_Proyecto.pdf) (editable: .docx). Consolida APF1, APF2 y APF3 en las secciones 1 a 20; la sección 18 tiene las conclusiones y recomendaciones.
+- Matriz: [matriz/APF3_Matriz_Casos_Incidencias_Metricas.xlsx](matriz/APF3_Matriz_Casos_Incidencias_Metricas.xlsx), con U-H01 y U-H02 (revisión heurística de usabilidad) en la hoja Incidencias.
+- Estado final: 28 incidencias registradas, 4 abiertas (SEC-02 aplazada, MOV-01, U-H01 y U-H02), ninguna de severidad alta. Aprobación de 88,7 % a 98,1 % (54 casos).
+- Usabilidad: protocolo, 7 tareas y revisión heurística. Las sesiones con usuarios no se ejecutaron; la ficha queda lista en [apf3/usabilidad/](apf3/usabilidad/).
+
 
 ## APF3 · Tercer avance (26/11/2026)
 
@@ -20,7 +28,7 @@
 
 Resultados principales: suite de regresión RG01–RG06 aprobada en las tres rondas; aprobación de 88,7 % a 98,1 % (54 casos, incluidos F32–F34); suite del proyecto con 101 pruebas y 0 fallos; Chrome, Firefox y WebKit de escritorio sin errores. SEC-02 (CSRF) queda abierto y aplazado; MOV-01 (móvil) queda abierto con corrección propuesta.
 
-Pendiente del APF3: sesiones de usabilidad con el grupo y corrección de MOV-01 (ver [PENDIENTES.md](PENDIENTES.md)).
+Abierto al cierre: SEC-02, MOV-01, U-H01 y U-H02; las recomendaciones están en la sección 18.3 del informe final.
 
 Ejecución de las pruebas nuevas (desde `scripts/`, con la aplicación corregida en el puerto 8082):
 
