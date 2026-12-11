@@ -3,9 +3,9 @@
 ## Entrega final (semana 18)
 
 - Informe final: [informe/Informe_Final_Proyecto.pdf](informe/Informe_Final_Proyecto.pdf) (editable: .docx). Consolida APF1, APF2 y APF3 en las secciones 1 a 20; la sección 18 tiene las conclusiones y recomendaciones.
-- Matriz: [matriz/APF3_Matriz_Casos_Incidencias_Metricas.xlsx](matriz/APF3_Matriz_Casos_Incidencias_Metricas.xlsx), con U-H01 y U-H02 (revisión heurística de usabilidad) en la hoja Incidencias.
-- Estado final: 28 incidencias registradas, 4 abiertas (SEC-02 aplazada, MOV-01, U-H01 y U-H02), ninguna de severidad alta. Aprobación de 88,7 % a 98,1 % (54 casos).
-- Usabilidad: protocolo, 7 tareas y revisión heurística. Las sesiones con usuarios no se ejecutaron; la ficha queda lista en [apf3/usabilidad/](apf3/usabilidad/).
+- Matriz: [matriz/APF3_Matriz_Casos_Incidencias_Metricas.xlsx](matriz/APF3_Matriz_Casos_Incidencias_Metricas.xlsx), con U-H01, U-H02 y U-01 (usabilidad) en la hoja Incidencias.
+- Estado final: 29 incidencias registradas, 5 abiertas (SEC-02 aplazada, MOV-01, U-H01, U-H02 y U-01), ninguna de severidad alta. Aprobación de 88,7 % a 98,1 % (54 casos).
+- Usabilidad: protocolo, 7 tareas, revisión heurística y una sesión con un participante (P1): 7 de 7 tareas, SEQ medio 5,9 y SUS 82,5. Las sesiones P2 y P3 no se ejecutaron. Datos en [apf3/usabilidad/Ficha_Usabilidad_APF3.xlsx](apf3/usabilidad/Ficha_Usabilidad_APF3.xlsx).
 
 
 ## APF3 · Tercer avance (26/11/2026)
